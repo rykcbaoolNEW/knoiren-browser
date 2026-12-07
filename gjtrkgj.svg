@@ -40,7 +40,7 @@
     // served by: a CDN may hand out a week-old copy of v2.html long after it
     // changed, and raw.githubusercontent never does. The copy next to this file
     // is the fallback, for a network that blocks raw.
-    var RAW = 'https://raw.githubusercontent.com/rykcbaoolNEW/knoiren-browser/main/index.html';
+    var RAW = 'https://cdn.jsdelivr.net/gh/rykcbaoolNEW/knoiren-browser@main/index.html';
 
     function ui() {
         return fetch(RAW, { cache: 'no-store' }).then(function (r) {
