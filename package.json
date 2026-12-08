@@ -1,8 +1,8 @@
 
 {
-  "name": "knoiren-browser",
-  "version": "1.0.7",
-  "description": "Complete Knoiren Browser repository",
+  "name": "rykbrowser45",
+  "version": "1.0.0",
+  "description": "RyK Browser - complete browser repository",
   "license": "MIT",
   "repository": {
     "type": "git",
@@ -15,7 +15,7 @@
     "**/.*"
   ],
   "keywords": [
-    "knoiren",
+    "rykbrowser45",
     "browser"
   ]
 }
